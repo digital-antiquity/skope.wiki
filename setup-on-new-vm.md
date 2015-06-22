@@ -1,4 +1,4 @@
-ssh -i {} ubuntu@141.142.168.30
+ssh -i {} ubuntu@**********
 sudo apt-get upgrade
 
 # java8
